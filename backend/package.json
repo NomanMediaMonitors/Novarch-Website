@@ -4,9 +4,9 @@
   "description": "NOVARCH REST API Backend Service",
   "main": "dist/server.js",
   "scripts": {
-    "dev": ".\\node_modules\\.bin\\tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "test:security": "tsx --test src/scripts/security.test.ts",
     "hash-password": "tsx src/scripts/hash-password.ts"
   },
